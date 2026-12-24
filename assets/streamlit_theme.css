@@ -1,0 +1,47 @@
+.stApp,[data-testid=stAppViewContainer]{background:var(--bg);color:var(--ink)}
+[data-testid=stHeader]{background:transparent}
+.stMainBlockContainer{max-width:1180px;padding:3.8rem 3rem}
+[data-testid=stSidebar]{background:var(--surface);border-right:1px solid var(--border)}
+[data-testid=stSidebarUserContent]{padding-top:1rem}
+.wordmark{font-weight:800;font-size:1.25rem;letter-spacing:-.04em;display:flex;align-items:center;gap:10px}
+.wordmark b{background:var(--sidebar);color:#83eee0;padding:0 7px;border-radius:8px;font-size:1.55rem}
+.wordmark small{font-size:.75rem;letter-spacing:.04em;color:var(--accent);background:var(--soft);padding:2px 7px;border-radius:5px}
+[data-testid=stSidebar] [role=radiogroup] label{padding:4px 7px;border-radius:7px}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked),[data-testid=stSidebar] [role=radiogroup] label:hover{background:var(--soft)}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked){box-shadow:inset 3px 0 var(--accent)}
+.hero,.workspace-intro{background:linear-gradient(112deg,var(--sidebar),var(--sidebar2));border-radius:16px;color:white;padding:22px 28px}
+.hero h1,.page-heading{color:white;font-size:clamp(1.55rem,3vw,2.3rem);font-weight:750;line-height:1.14;letter-spacing:-.04em;padding:0;margin:8px 0}
+.hero p,.page-description{color:#e3e9f8;margin:0;line-height:1.5}
+.section-kicker{color:#93efe3;font-weight:700;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase}
+[data-testid=stCaptionContainer] p{color:var(--muted)}
+.stButton button,.stDownloadButton button{border-radius:9px}
+.stButton button[kind=primary]{background:var(--accent);border-color:var(--accent);color:white}
+button:focus-visible,input:focus-visible,[role=slider]:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+[data-testid=stMetric],[data-testid=stExpander],[data-testid=stPlotlyChart],.research-note,.workflow-step{background:var(--surface);border:1px solid var(--border);border-radius:12px}
+[data-testid=stMetric]{padding:13px 16px;border-top:3px solid var(--accent)}
+[data-testid=stMetricValue]{font-size:1.65rem;font-weight:700;letter-spacing:-.035em}
+.research-note{border-left:4px solid var(--accent2);padding:12px 18px}
+.research-note strong,.workflow-step small{display:block;color:var(--muted)}
+.workflow-strip,.workflow-step{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.workflow-step{flex:1 1 145px;padding:10px;font-size:.9rem}
+.step-number{background:var(--soft);color:var(--accent);padding:6px;border-radius:8px}
+.complete .step-number{background:#d6f9ed;color:#10574a}
+.trend{background:var(--surface);border:1px solid var(--border);padding:14px 18px;border-radius:12px;font-size:.84rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.trend>div:first-child{font-weight:650;margin-bottom:6px}
+.bar{display:grid;grid-template-columns:42px 1fr 65px;align-items:center;padding:3px 6px;border-radius:6px}
+.bar strong{text-align:right}
+.bar i,.bar em{display:block;height:8px;border-radius:5px;background:var(--bg)}
+.bar em{background:var(--accent2)}
+.bar.active{background:var(--soft);color:var(--ink);font-weight:bold;outline:1px solid var(--accent)}
+.active em{background:var(--accent)}
+@media(max-width:760px){.stMainBlockContainer{padding:3.6rem 1rem 2rem}.hero,.workspace-intro{padding:16px}.workflow-step{flex-basis:90px}.trend{padding:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Obsidian presentation: scoped to the default dark palette. */
+:root:has(.stApp){color-scheme:dark}
+.stApp .wordmark b,.stApp .section-kicker,.stApp .hero p,.stApp .page-description{color:var(--ink)}
+.stApp .complete .step-number{background:var(--soft);color:var(--ink)}
+.stApp .stButton button[kind=primary]{background:var(--soft);color:var(--ink);border-color:var(--border)}
+.stApp [data-testid=stFileUploaderDropzone]{background:var(--soft);color:var(--ink);border:1px solid var(--border)}
+.stApp [data-testid=stSidebar] [data-testid=stMarkdownContainer]{color:var(--ink)}
+.stApp a{color:var(--ink);text-decoration:underline}
