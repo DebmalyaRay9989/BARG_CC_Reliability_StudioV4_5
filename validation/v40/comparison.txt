@@ -1,0 +1,16 @@
+Demo record count 18
+PASS Quick 0.0 3 2 new 0 reused
+PASS Quick 0.0 5 2 new 2 reused
+PASS Quick 0.0 4 0 new 3 reused
+PASS Quick 0.75 3 4 new 0 reused
+PASS Quick 0.75 5 4 new 4 reused
+PASS Quick 0.75 4 0 new 6 reused
+PASS Research 0.0 3 2 new 0 reused
+PASS Research 0.0 5 2 new 2 reused
+PASS Research 0.0 4 0 new 3 reused
+PASS Research 0.75 3 4 new 0 reused
+PASS Research 0.75 5 4 new 4 reused
+PASS Research 0.75 4 0 new 6 reused
+PASS invalidation, copy isolation and eviction
+Research K2–5 after K2–3, prepared features, 5 repeats, seconds (V3.2 then V4) [[0.34288730499997655, 1.3133485169998949, 3.2487014829999907, 0.17494776699993508, 0.26995855500001653], [2.0551022419999754, 1.8694201559999328, 1.3929631169999084, 0.24253698600000462, 0.10036358500008191]]
+Median seconds: [0.34288730499997655, 1.3929631169999084]

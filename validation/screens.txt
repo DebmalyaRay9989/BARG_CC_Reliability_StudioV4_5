@@ -1,0 +1,20 @@
+2026-12-21 11:21:46.433 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASS appearance: Aurora · indigo / teal
+PASS appearance: Ocean · blue / cyan
+PASS appearance: Graphite · plum / copper
+PASS Home
+PASS 01 · Results
+PASS 02 · Bounded gate lab
+PASS selected view-loss curve
+PASS 03 · Document features
+PASS 04 · Diagnostics
+PASS 05 · Archive upload & clustering
+PASS demo import
+PASS clustering and first document inspector
+PASS second document inspector
+PASS one-refit audit
+PASS 06 · View-loss certification
+PASS live Digits simulation
+PASS 07 · Research & provenance
+PASS evidence integrity status
+Workspace and interaction checks passed; no captured legacy width warnings. Browser rendering still requires manual check.

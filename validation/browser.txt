@@ -1,0 +1,19 @@
+PASS home41
+PASS mobile41
+PASS demo and deferred charts
+PASS audit and report # BARG-CC document run
+
+Selected K **4** from 2–4.
+
+18 assigned, 0 excluded.
+
+Profile Research · seed 17 · κ 0 · row normalization True.
+
+## One-refit audit
+
+Dropout probability 10%. Overall coverage 100.0%.
+
+No records lost a view in this draw. Affected coverage is undefined. Try a higher loss probability.
+
+The results describe this collection. They do not establish semantic accuracy or global optimality.
+

@@ -1,0 +1,8 @@
+2026-12-21 11:24:09.797 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+home 2.3358 80464  0
+Cluster documents 0.3661 84176  0
+Load bundled mixed-document demo archive 3.2597 146800 document_pipeline,pandas 0
+Run clustering and matched baseline 12.7462 248760 engine,document_pipeline,sklearn,pandas 0
+repeat 0.1803 252344 engine,document_pipeline,sklearn,pandas 0
+repeat 0.2873 252984 engine,document_pipeline,sklearn,pandas 0
+repeat 0.281 253368 engine,document_pipeline,sklearn,pandas 0
